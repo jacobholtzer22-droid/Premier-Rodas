@@ -89,7 +89,6 @@ export const GALLERY_IMAGES: string[] = [
   '/images/gallery/rodas-442.jpg',
   '/images/gallery/rodas-443.jpg',
   '/images/gallery/rodas-444.jpg',
-  '/images/gallery/rodas-445.jpg',
   '/images/gallery/rodas-446.jpg',
   '/images/gallery/rodas-447.jpg',
   '/images/gallery/rodas-448.jpg',

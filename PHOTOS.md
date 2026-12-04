@@ -90,3 +90,5 @@ and retaining wall photos first (`FEATURED_FIRST` in `app/gallery/page.tsx`).
 - There are **no snow photos** in the set, so the Snow Removal service card uses a clean property
   shot. Swap it in `lib/content.ts` if a winter photo becomes available.
 - All site copy/contact details live in `lib/content.ts`.
+
+- 2026-12-04: rodas-445.jpg (customer business sign visible) taken off the site; file kept at .research/held/rodas-445.jpg, not served.
