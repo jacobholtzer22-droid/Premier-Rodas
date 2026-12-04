@@ -1,4 +1,5 @@
 import { VIDEO_GROUPS } from '@/lib/videos';
+import VideoTile from '@/components/VideoTile';
 
 /**
  * All job clips pulled from the Rodas Premier Facebook page, grouped by work type.
@@ -9,29 +10,19 @@ export default function VideoGallery() {
     <div className="space-y-14">
       {VIDEO_GROUPS.map((g) => (
         <div key={g.label}>
-          <h3 className="font-display text-xl font-semibold text-ink">{g.label}</h3>
-          <div className="mt-5 grid grid-cols-2 items-start gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          <h3 className="h-sub border-b border-ink/10 pb-3">{g.label}</h3>
+          <div className="mt-6 grid grid-cols-2 items-start gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {g.videos.map((v, i) => {
               const landscape = v.w > v.h;
               return (
-                <div
+                <VideoTile
                   key={v.src}
-                  className={`overflow-hidden rounded-2xl bg-brand-950 shadow-soft ring-1 ring-brand-900/10 ${
-                    landscape ? 'col-span-2' : ''
-                  }`}
+                  src={v.src}
+                  poster={v.poster}
+                  label={`${g.label}, clip ${i + 1}`}
+                  className={landscape ? 'col-span-2' : ''}
                   style={{ aspectRatio: `${v.w} / ${v.h}` }}
-                >
-                  <video
-                    className="h-full w-full object-cover"
-                    src={v.src}
-                    poster={v.poster}
-                    controls
-                    muted
-                    playsInline
-                    preload="none"
-                    aria-label={`${g.label}, clip ${i + 1}`}
-                  />
-                </div>
+                />
               );
             })}
           </div>

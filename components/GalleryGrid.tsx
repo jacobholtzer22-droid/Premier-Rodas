@@ -17,7 +17,7 @@ export default function GalleryGrid({ images }: { images: string[] }) {
         {shown.map((src, i) => (
           <div
             key={src}
-            className="group relative aspect-square overflow-hidden rounded-2xl bg-brand-100 shadow-soft ring-1 ring-brand-900/5"
+            className="group relative aspect-square overflow-hidden rounded bg-brand-100"
           >
             <Image
               src={src}
@@ -25,10 +25,9 @@ export default function GalleryGrid({ images }: { images: string[] }) {
               fill
               loading={i < PAGE_SIZE ? 'eager' : 'lazy'}
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className="object-cover transition duration-500 group-hover:scale-[1.04]"
+              className="object-cover transition duration-500 group-hover:scale-[1.03]"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-brand-950/20 to-transparent opacity-0 transition group-hover:opacity-100" />
-          </div>
+                      </div>
         ))}
       </div>
 

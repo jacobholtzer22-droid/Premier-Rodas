@@ -17,20 +17,15 @@ export function Section({
 }
 
 export function SectionHeader({
-  eyebrow,
   title,
   description,
-  center = false,
 }: {
-  eyebrow?: string;
   title: string;
   description?: string;
-  center?: boolean;
 }) {
   return (
-    <div className={`max-w-2xl ${center ? 'mx-auto text-center' : ''}`}>
-      {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-      <h2 className="h-section mt-3">{title}</h2>
+    <div className="max-w-2xl">
+      <h2 className="h-section">{title}</h2>
       {description && <p className="lead mt-4">{description}</p>}
     </div>
   );

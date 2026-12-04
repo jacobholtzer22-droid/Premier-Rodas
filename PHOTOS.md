@@ -45,15 +45,14 @@ cd "Rodas Premier Lawn & Snow Services Website"
 
 Source: https://www.facebook.com/profile.php?id=61566481028465 (public page, full-size images from each
 photo page, resized to 1400px long edge, JPEG q80, EXIF/GPS stripped). Saved as `rodas-401..493.jpg`
-(93 files, ~39 MB). `lib/gallery.ts` regenerated (136 photos). Gallery page puts the tear-out, rock bed
+(93 files, ~39 MB; 494..502 added later, 9 files). `lib/gallery.ts` regenerated (145 photos). Gallery page puts the tear-out, rock bed
 and retaining wall photos first (`FEATURED_FIRST` in `app/gallery/page.tsx`).
 
-- **Photo count line:** found 176 on Facebook / 169 unique (7 exact duplicates) / **93 placed** / 76 rejected (169 - 76 = 93).
-- **Photo rejects, grouped:** 25 low value (bland, cluttered, dark, bare or weedy); 21 near-identical shots of a scene
+- **Photo count line:** found 176 on Facebook / 169 unique (7 exact duplicates) / **102 placed** / 67 rejected (169 - 67 = 102). 2026-12-04 second pass: 9 of the 25 "low value" photos were re-reviewed and added as `rodas-494..502`.
+- **Photo rejects, grouped:** 16 low value (bland, cluttered, dark, bare or weedy, blurry); 21 near-identical shots of a scene
   already kept; 11 text graphics, screenshots, review cards, logos or flyers; 9 already on the site;
   5 third-party business signage; 3 off-topic or personal (dog, cow, safety shot); 2 readable house number up close.
-- Featured: Home hero is now `rodas-493.jpg` (finished boulder + river rock bed by a deck, on-message for the new headline;
-  `rodas-301.jpg` stays in the gallery). Services · Landscaping image is `rodas-492.jpg` (river rock install under a deck).
+- Featured: Home hero (revamp branch) is `rodas-404.jpg` (finished boulder and mulch bed, 1400 px wide so it is not upscaled at 1440; `rodas-493.jpg` is a card in Recent work). Services · Landscaping image is `rodas-492.jpg` (river rock install under a deck).
   Services page has a "Tear-outs, rock beds and retaining walls" strip: `rodas-490`, `435`, `491`, `431`.
 
 ### Videos (2026-12-04, from Facebook videos tab + reels)

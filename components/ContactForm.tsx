@@ -69,11 +69,11 @@ export default function ContactForm() {
   if (submitted) {
     return (
       <div className="card-soft text-center">
-        <div className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-brand-100 text-brand-700">
+        <div className="mx-auto grid h-14 w-14 place-items-center rounded bg-brand-100 text-brand-700">
           <CheckCircle2 className="h-7 w-7" />
         </div>
-        <h3 className="mt-5 font-display text-2xl font-semibold text-ink">
-          Thanks — we&apos;ll be in touch!
+        <h3 className="mt-5 h-sub">
+          Thanks, we&apos;ll be in touch!
         </h3>
         <p className="mt-3 text-sm leading-relaxed text-ink/70">
           Your request has been received. We usually respond the same day. For anything urgent,
@@ -89,7 +89,7 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="card-soft">
-      <h3 className="font-display text-2xl font-semibold text-ink">Request a free quote</h3>
+      <h3 className="h-sub">Request a free quote</h3>
       <p className="mt-2 text-sm text-ink/70">
         Tell us a little about your property and what you&apos;re looking for.
       </p>
@@ -108,7 +108,7 @@ export default function ContactForm() {
             name="service"
             required
             defaultValue=""
-            className="mt-2 block w-full rounded-xl border border-brand-900/10 bg-white px-4 py-3 text-sm text-ink shadow-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200"
+            className="mt-2 block w-full rounded border border-ink/25 bg-white px-4 py-3 text-base text-ink focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-700/30"
           >
             <option value="" disabled>
               Select a service…
@@ -129,7 +129,7 @@ export default function ContactForm() {
             name="message"
             rows={5}
             placeholder="Property details, timing, anything we should know…"
-            className="mt-2 block w-full rounded-xl border border-brand-900/10 bg-white px-4 py-3 text-sm text-ink shadow-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200"
+            className="mt-2 block w-full rounded border border-ink/25 bg-white px-4 py-3 text-base text-ink focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-700/30"
           />
         </div>
         <label className="flex items-start gap-2 text-xs text-ink/60 sm:col-span-2">
@@ -146,7 +146,7 @@ export default function ContactForm() {
       </div>
 
       {error && (
-        <p className="mt-4 rounded-xl border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-700">
+        <p className="mt-4 rounded border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-700">
           {error}
         </p>
       )}
@@ -188,7 +188,7 @@ function Field({
         name={name}
         required={required}
         autoComplete={autoComplete}
-        className="mt-2 block w-full rounded-xl border border-brand-900/10 bg-white px-4 py-3 text-sm text-ink shadow-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200"
+        className="mt-2 block w-full rounded border border-ink/25 bg-white px-4 py-3 text-base text-ink focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-700/30"
       />
     </div>
   );

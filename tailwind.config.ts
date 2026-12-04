@@ -5,50 +5,36 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Brand teal/cyan — pulled from the crowned-eagle logo
+        // Deep teal from the logo, used as the single action colour
         brand: {
-          50: '#ecfdff',
-          100: '#cff7fe',
-          200: '#a5eefc',
-          300: '#67e0f9',
-          400: '#27c7ec',
-          500: '#0aa7d0',
-          600: '#0c84af',
-          700: '#126a8e',
-          800: '#185674',
-          900: '#194862',
-          950: '#0a2e42',
+          50: '#EEF5F6',
+          100: '#D6E8EA',
+          200: '#AFD2D6',
+          300: '#7DB4BB',
+          400: '#4A8F99',
+          500: '#2A7480',
+          600: '#176774',
+          700: '#0F5B66',
+          800: '#0B4A53',
+          900: '#093A41',
+          950: '#0E1A1C',
         },
-        // Gold accent — the crown + mane highlights
+        // Gold from the lion: stars and one small accent only
         gold: {
-          50: '#fefaec',
-          100: '#fbf0c8',
-          200: '#f7df8d',
-          300: '#f3c84a',
-          400: '#f0b524',
-          500: '#e09712',
-          600: '#c2720d',
-          700: '#a1500f',
-          800: '#833f14',
-          900: '#6e3413',
+          300: '#EDC25A',
+          400: '#E3A91B',
+          500: '#C98F0B',
         },
-        ink: '#0c1a22',
-        cream: '#f7fbfc',
+        ink: '#0E1A1C',
+        paper: '#F6F4EE',
+        cream: '#F6F4EE',
       },
       fontFamily: {
         sans: ['var(--font-sans)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        display: ['var(--font-display)', 'ui-serif', 'Georgia', 'serif'],
+        display: ['var(--font-display)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       maxWidth: {
-        container: '1200px',
-      },
-      boxShadow: {
-        soft: '0 8px 30px -12px rgba(12, 46, 66, 0.25)',
-        lift: '0 20px 50px -20px rgba(12, 46, 66, 0.35)',
-      },
-      backgroundImage: {
-        'brand-gradient': 'linear-gradient(135deg, #126a8e 0%, #0aa7d0 50%, #27c7ec 100%)',
-        'gold-gradient': 'linear-gradient(135deg, #f0b524 0%, #f3c84a 100%)',
+        container: '1240px',
       },
     },
   },

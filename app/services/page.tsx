@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Check } from 'lucide-react';
 import { Section } from '@/components/Section';
 import CTASection from '@/components/CTASection';
 import PageHero from '@/components/PageHero';
@@ -8,9 +7,9 @@ import Photo from '@/components/Photo';
 import { SERVICES } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Services — Lawn Care, Landscaping & Snow Removal | Rodas Premier Landscaping',
+  title: 'Services: Tear-Outs, Rock Beds, Lawn Care & Snow Removal | Rodas Premier Landscaping',
   description:
-    'Premium lawn care, landscaping, and snow removal services across Grand Rapids and West Michigan.',
+    'Landscape tear-outs, rock and boulder beds, retaining walls, lawn care and snow removal across Grand Rapids and West Michigan.',
 };
 
 const TEAROUT_PHOTOS = [
@@ -24,66 +23,61 @@ export default function ServicesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Our services"
-        title="Premium care for every season."
-        description="One trusted, local crew for the work that keeps your property looking its best — spring, summer, fall, and through every Michigan winter."
+        image="/images/gallery/rodas-118.jpg"
+        position="object-[50%_60%]"
+        title="Landscaping, lawn care and snow."
+        description="One local crew for the work that keeps your property looking its best, from the first tear-out to the last plow."
       />
 
-      {/* SERVICE BLOCKS */}
       {SERVICES.map((s, i) => {
-        const Icon = s.icon;
         const reversed = i % 2 === 1;
         return (
-          <Section key={s.slug} id={s.slug} className={i % 2 === 1 ? 'bg-cream' : ''}>
-            <div className="grid items-center gap-12 lg:grid-cols-2">
-              <div className={reversed ? 'lg:order-2' : ''}>
-                <div className="inline-grid h-12 w-12 place-items-center rounded-xl bg-brand-gradient text-white">
-                  <Icon className="h-6 w-6" />
-                </div>
-                <h2 className="h-section mt-5">{s.title}</h2>
+          <Section key={s.slug} id={s.slug} className={reversed ? 'bg-white' : 'bg-paper'}>
+            <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+              <div className={`lg:col-span-6 ${reversed ? 'lg:order-2' : ''}`}>
+                <Photo
+                  src={s.image!}
+                  alt={s.imageAlt ?? s.title}
+                  aspect="aspect-[4/3]"
+                  sizes="(max-width: 1024px) 100vw, 600px"
+                  position={s.slug === 'snow-removal' ? 'object-[50%_60%]' : 'object-center'}
+                />
+              </div>
+              <div className={`lg:col-span-6 ${reversed ? 'lg:order-1' : ''}`}>
+                <h2 className="h-section">{s.title}</h2>
                 <p className="lead mt-4">{s.long}</p>
-                <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                <ul className="mt-6 grid gap-x-6 sm:grid-cols-2">
                   {s.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2.5 text-sm text-ink/75">
-                      <span className="mt-0.5 grid h-5 w-5 flex-shrink-0 place-items-center rounded-full bg-brand-100 text-brand-700">
-                        <Check className="h-3.5 w-3.5" />
-                      </span>
+                    <li key={f} className="border-t border-ink/10 py-3 text-base text-ink/80">
                       {f}
                     </li>
                   ))}
                 </ul>
                 <Link href="/contact" className="btn-primary mt-8">
-                  Request a quote <ArrowRight className="ml-2 h-4 w-4" />
+                  Request a quote
                 </Link>
-              </div>
-              <div className={reversed ? 'lg:order-1' : ''}>
-                <Photo src={s.image!} alt={s.imageAlt ?? s.title} aspect="aspect-[4/3]" />
               </div>
             </div>
           </Section>
         );
       })}
 
-      {/* RECENT TEAR-OUT / ROCK WORK */}
-      <Section className="bg-cream">
-        <div className="max-w-2xl">
-          <p className="eyebrow">Recent work</p>
-          <h2 className="h-section mt-3">Tear-outs, rock beds and retaining walls.</h2>
-          <p className="lead mt-4">
+      <section className="bg-ink py-16 text-white sm:py-24">
+        <div className="container-page">
+          <h2 className="h-section max-w-2xl !text-white">Tear-outs, rock beds and retaining walls.</h2>
+          <p className="mt-4 max-w-xl text-lg leading-[1.7] text-white/85">
             Overgrown beds cleared, old shrubs pulled out, and the space rebuilt to last.
           </p>
-        </div>
-        <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {TEAROUT_PHOTOS.map((p) => (
-            <Photo key={p.src} src={p.src} alt={p.alt} aspect="aspect-[4/5]" sizes="(max-width: 1024px) 50vw, 25vw" />
-          ))}
-        </div>
-        <div className="mt-8">
-          <Link href="/gallery" className="btn-outline">
-            See more of our work <ArrowRight className="ml-2 h-4 w-4" />
+          <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {TEAROUT_PHOTOS.map((p) => (
+              <Photo key={p.src} src={p.src} alt={p.alt} aspect="aspect-[4/5]" sizes="(max-width: 1024px) 50vw, 25vw" />
+            ))}
+          </div>
+          <Link href="/gallery" className="btn-ghost-light mt-8">
+            See more of our work
           </Link>
         </div>
-      </Section>
+      </section>
 
       <CTASection />
     </>

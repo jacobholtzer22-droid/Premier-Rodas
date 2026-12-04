@@ -138,6 +138,15 @@ export const GALLERY_IMAGES: string[] = [
   '/images/gallery/rodas-491.jpg',
   '/images/gallery/rodas-492.jpg',
   '/images/gallery/rodas-493.jpg',
+  '/images/gallery/rodas-494.jpg',
+  '/images/gallery/rodas-495.jpg',
+  '/images/gallery/rodas-496.jpg',
+  '/images/gallery/rodas-497.jpg',
+  '/images/gallery/rodas-498.jpg',
+  '/images/gallery/rodas-499.jpg',
+  '/images/gallery/rodas-500.jpg',
+  '/images/gallery/rodas-501.jpg',
+  '/images/gallery/rodas-502.jpg',
 ];
 
 export const GALLERY_COUNT = GALLERY_IMAGES.length;
