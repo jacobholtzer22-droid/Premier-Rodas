@@ -26,13 +26,13 @@ export default function HomePage() {
               Serving Grand Rapids &amp; West Michigan
             </div>
             <h1 className="h-display mt-5 !text-white">
-              A premier lawn,{' '}
-              <span className="bg-gold-gradient bg-clip-text text-transparent">year-round.</span>
+              Tear-outs, rock beds &amp; lawn care in{' '}
+              <span className="bg-gold-gradient bg-clip-text text-transparent">Grand Rapids.</span>
             </h1>
             <p className="lead mt-5 max-w-xl !text-brand-50/80">
-              Premium lawn care, landscaping, and snow removal that enhances the beauty and safety
-              of your property in every season — delivered by a local crew that treats your yard
-              like its own.
+              Overgrown bushes pulled, old beds torn out and rebuilt with river rock, boulders and
+              retaining walls. Weekly mowing and snow plowing too. One local crew that treats your
+              yard like its own.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link href="/contact" className="btn-gold w-full sm:w-auto">
@@ -57,8 +57,8 @@ export default function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl ring-1 ring-white/10">
               <Photo
-                src="/images/gallery/rodas-301.jpg"
-                alt="Rodas Premier crew setting natural stone edging along a freshly striped lawn in Grand Rapids"
+                src="/images/gallery/rodas-493.jpg"
+                alt="Finished boulder and river rock bed with perennials along a backyard deck in Grand Rapids"
                 aspect="aspect-[4/5]"
                 priority
                 sizes="(max-width: 1024px) 100vw, 45vw"

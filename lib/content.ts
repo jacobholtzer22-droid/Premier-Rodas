@@ -24,13 +24,14 @@ export const BUSINESS = {
   legalName: 'Rodas Premier Lawn & Snow Services',
   tagline: 'Transforming Lawns, One Yard at a Time',
   blurb:
-    'Lawn maintenance, landscaping, and snow removal solutions to enhance the beauty and safety of your property year-round.',
+    'Landscape tear-outs, rock and boulder beds, lawn care and snow removal for homes and businesses around Grand Rapids.',
   phone: '(616) 337-8944',
   phoneHref: 'tel:+16163378944',
   email: 'premierlawncare50@gmail.com',
   emailHref: 'mailto:premierlawncare50@gmail.com',
   area: 'Grand Rapids & West Michigan',
   hours: 'Mon–Sat 8 AM – 6 PM',
+  facebook: 'https://www.facebook.com/profile.php?id=61566481028465',
 };
 
 /* ---------------------------------------------------------------- */
@@ -70,12 +71,16 @@ export const SERVICES: Service[] = [
     slug: 'landscaping',
     title: 'Landscaping',
     short:
-      'Design, planting, pruning, and seasonal cleanup to make your outdoor space look amazing.',
+      'Tear-outs, bush removal, river rock and boulder beds, retaining walls, planting, and seasonal cleanup.',
     long: 'From fresh garden beds to full property refreshes, our landscaping brings structure and beauty to your outdoor space. We handle design, planting, pruning, mulching, and seasonal cleanups — building landscapes that look incredible today and grow more beautiful over time.',
     icon: Leaf,
-    image: '/images/gallery/rodas-025.jpg',
-    imageAlt: 'American flag over a freshly maintained lawn and curved landscaped bed at golden hour',
+    image: '/images/gallery/rodas-492.jpg',
+    imageAlt: 'Crew spreading river rock into a drainage bed under a deck with a compact track loader',
     features: [
+      'Landscape tear-outs',
+      'Bush & shrub removal',
+      'River rock & boulder beds',
+      'Retaining walls',
       'Landscape design & installation',
       'Planting — trees, shrubs & perennials',
       'Pruning & shaping',
@@ -136,7 +141,7 @@ export const VALUE_PROPS: { title: string; body: string; icon: LucideIcon }[] = 
 export const STATS = [
   { value: '5.0', label: 'Customer rating' },
   { value: '9+', label: 'Cities served' },
-  { value: 'Year-Round', label: 'Lawn & snow service' },
+  { value: '100%', label: 'Recommended on Facebook' },
 ];
 
 /* ---------------------------------------------------------------- */
@@ -195,8 +200,8 @@ export const ABOUT_HIGHLIGHTS: { title: string; body: string; icon: LucideIcon }
     icon: HeartHandshake,
   },
   {
-    title: 'Year-Round Partner',
-    body: 'Lawn and landscaping in the warm months, snow and ice management in the cold. One trusted crew, all year.',
+    title: 'Lawn in Summer, Plows in Winter',
+    body: 'Mowing and landscaping through the warm months, snow and ice in the cold ones. Same crew the whole way.',
     icon: TreeDeciduous,
   },
 ];

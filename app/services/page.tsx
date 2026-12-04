@@ -13,6 +13,13 @@ export const metadata: Metadata = {
     'Premium lawn care, landscaping, and snow removal services across Grand Rapids and West Michigan.',
 };
 
+const TEAROUT_PHOTOS = [
+  { src: '/images/gallery/rodas-490.jpg', alt: 'Overgrown brush and shrubs on a slope before clearing' },
+  { src: '/images/gallery/rodas-435.jpg', alt: 'Cleared yard edge behind a garage with cut brush and hostas left in place' },
+  { src: '/images/gallery/rodas-491.jpg', alt: 'New planting bed with young shrubs and fresh mulch beside a deck walkway' },
+  { src: '/images/gallery/rodas-431.jpg', alt: 'Timber retaining wall along a concrete patio beside a home' },
+];
+
 export default function ServicesPage() {
   return (
     <>
@@ -56,6 +63,27 @@ export default function ServicesPage() {
           </Section>
         );
       })}
+
+      {/* RECENT TEAR-OUT / ROCK WORK */}
+      <Section className="bg-cream">
+        <div className="max-w-2xl">
+          <p className="eyebrow">Recent work</p>
+          <h2 className="h-section mt-3">Tear-outs, rock beds and retaining walls.</h2>
+          <p className="lead mt-4">
+            Overgrown beds cleared, old shrubs pulled out, and the space rebuilt to last.
+          </p>
+        </div>
+        <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {TEAROUT_PHOTOS.map((p) => (
+            <Photo key={p.src} src={p.src} alt={p.alt} aspect="aspect-[4/5]" sizes="(max-width: 1024px) 50vw, 25vw" />
+          ))}
+        </div>
+        <div className="mt-8">
+          <Link href="/gallery" className="btn-outline">
+            See more of our work <ArrowRight className="ml-2 h-4 w-4" />
+          </Link>
+        </div>
+      </Section>
 
       <CTASection />
     </>

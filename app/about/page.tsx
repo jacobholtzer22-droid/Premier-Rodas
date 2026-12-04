@@ -38,7 +38,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink/70">
               And when winter arrives, we keep your property safe with efficient, reliable snow
-              plowing and de-icing. One trusted partner, all year round — fully licensed, insured,
+              plowing and de-icing. One trusted crew in every season. Fully licensed, insured,
               and committed to earning your five-star review.
             </p>
             <Link href="/contact" className="btn-primary mt-8">

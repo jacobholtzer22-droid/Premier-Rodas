@@ -3,13 +3,13 @@ import { Section, SectionHeader } from '@/components/Section';
 
 type Item =
   | { type: 'image'; src: string; alt: string }
-  | { type: 'video'; src: string };
+  | { type: 'video'; src: string; poster?: string };
 
 const GROUPS: { label: string; items: [Item, Item] }[] = [
   {
     label: 'Lawn & Landscaping',
     items: [
-      { type: 'image', src: '/images/gallery/rodas-303.jpg', alt: 'Crew raking fresh river rock into a drainage bed under a deck' },
+      { type: 'video', src: '/videos/fb-10.mp4', poster: '/videos/fb-10.jpg' },
       { type: 'image', src: '/images/gallery/rodas-306.jpg', alt: 'Finished boulder and river rock bed with perennials around a backyard deck' },
     ],
   },
@@ -17,7 +17,7 @@ const GROUPS: { label: string; items: [Item, Item] }[] = [
     label: 'Fall Cleanups',
     items: [
       { type: 'image', src: '/images/gallery/rodas-122.jpg', alt: 'Crisp fall landscaping with red-leafed shrubs and stone edging' },
-      { type: 'image', src: '/images/gallery/rodas-145.jpg', alt: 'Fall property cleanup and lawn renovation in front of a home' },
+      { type: 'video', src: '/videos/fb-30.mp4', poster: '/videos/fb-30.jpg' },
     ],
   },
   {
@@ -45,10 +45,11 @@ function Tile({ item }: { item: Item }) {
         <video
           className="h-full w-full object-cover"
           src={item.src}
+          poster={item.poster}
           controls
           muted
           playsInline
-          preload="metadata"
+          preload={item.poster ? 'none' : 'metadata'}
           loop
         />
       )}
@@ -58,9 +59,10 @@ function Tile({ item }: { item: Item }) {
 
 /**
  * Seasonal work showcase, grouped in three labeled pairs:
- * Lawn & Landscaping (photos), Fall Cleanups (photos), Snow Removal (clips).
- * The snow clips are web-safe H.264; lawn/landscaping & fall use photos
- * because Clay's warm-season videos are HEVC (not browser-playable).
+ * Lawn & Landscaping (one clip + one photo), Fall Cleanups (one clip + one photo),
+ * Snow Removal (two clips). All clips are web-safe H.264. The lawn and fall tiles
+ * use clips transcoded from Clay's Facebook page (fb-NN.mp4, see PHOTOS.md); the
+ * full set lives in the Videos section on /gallery.
  */
 export default function VideoShowcase() {
   return (

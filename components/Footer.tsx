@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Facebook } from 'lucide-react';
 import { BUSINESS, SERVICE_AREAS } from '@/lib/content';
 
 export default function Footer() {
@@ -38,6 +38,15 @@ export default function Footer() {
               <Clock className="h-4 w-4 flex-shrink-0 text-gold-300" /> {BUSINESS.hours}
             </div>
           </div>
+          <a
+            href={BUSINESS.facebook}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Rodas Premier on Facebook (opens in a new tab)"
+            className="mt-3 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-gold-300 ring-1 ring-white/15 transition hover:bg-white/20 hover:text-white"
+          >
+            <Facebook className="h-5 w-5" aria-hidden="true" />
+          </a>
         </div>
 
         <div>

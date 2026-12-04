@@ -41,6 +41,38 @@ cd "Rodas Premier Lawn & Snow Services Website"
 
 - 2026-12-03: 7 photos from Clay added (rodas-301..307), hero swapped.
 
+### 2026-12-04: pulled from Clay's Facebook business page
+
+Source: https://www.facebook.com/profile.php?id=61566481028465 (public page, full-size images from each
+photo page, resized to 1400px long edge, JPEG q80, EXIF/GPS stripped). Saved as `rodas-401..493.jpg`
+(93 files, ~39 MB). `lib/gallery.ts` regenerated (136 photos). Gallery page puts the tear-out, rock bed
+and retaining wall photos first (`FEATURED_FIRST` in `app/gallery/page.tsx`).
+
+- **Photo count line:** found 176 on Facebook / 169 unique (7 exact duplicates) / **93 placed** / 76 rejected (169 - 76 = 93).
+- **Photo rejects, grouped:** 25 low value (bland, cluttered, dark, bare or weedy); 21 near-identical shots of a scene
+  already kept; 11 text graphics, screenshots, review cards, logos or flyers; 9 already on the site;
+  5 third-party business signage; 3 off-topic or personal (dog, cow, safety shot); 2 readable house number up close.
+- Featured: Home hero is now `rodas-493.jpg` (finished boulder + river rock bed by a deck, on-message for the new headline;
+  `rodas-301.jpg` stays in the gallery). Services · Landscaping image is `rodas-492.jpg` (river rock install under a deck).
+  Services page has a "Tear-outs, rock beds and retaining walls" strip: `rodas-490`, `435`, `491`, `431`.
+
+### Videos (2026-12-04, from Facebook videos tab + reels)
+
+- Transcoded to H.264 mp4 (yuv420p, +faststart, crf 30, capped 800 kbps, long edge max 960, audio stripped, black letterbox bars cropped,
+  max 60 s) as `public/videos/fb-01..35.mp4`, each with a poster `fb-NN.jpg`. Total ~100 MB, largest 6 MB.
+- Listed in `lib/videos.ts`; shown in the **Videos** section of `/gallery` (`components/VideoGallery.tsx`: `preload="none"`, poster,
+  controls, `playsInline`). `VideoShowcase` Lawn & Landscaping tile 1 is `fb-10` (river rock install) and Fall Cleanups tile 2 is `fb-30`.
+- **Video count line:** found 96 on Facebook (32 on the videos tab, 93 reels, 29 overlap) / 96 unique / **35 placed** / 61 rejected (96 - 61 = 35).
+- **Video rejects, grouped:** 44 only available at 360x640 on Facebook (no HD version exists on the page; too soft for the site);
+  10 text overlays, CapCut watermarks or a screenshot; 2 off-topic (dog, pool fence); 5 near-identical, dark or low-value.
+- Not harvested: one reel on Clay's personal profile (not the business page).
+
+### Socials
+
+- Facebook business page linked: `BUSINESS.facebook` in `lib/content.ts`; Footer icon (all pages), Contact page row, and a
+  "See more of our work on Facebook" button on `/gallery`. The page's About tab lists only the website, so no other socials were added.
+  The site has no JSON-LD, so there is no `sameAs` to update.
+
 ## Videos
 
 - **Note:** Of the 155 source `.mov` files, 105 were **HEVC** (won't play in Chrome/Firefox) and

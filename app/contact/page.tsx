@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Facebook } from 'lucide-react';
 import ContactForm from '@/components/ContactForm';
 import PageHero from '@/components/PageHero';
 import { BUSINESS } from '@/lib/content';
@@ -33,6 +33,13 @@ export default function ContactPage() {
               <ContactRow icon={Mail} label="Email" value={BUSINESS.email} href={BUSINESS.emailHref} />
               <ContactRow icon={MapPin} label="Service area" value={BUSINESS.area} />
               <ContactRow icon={Clock} label="Hours" value={BUSINESS.hours} />
+              <ContactRow
+                icon={Facebook}
+                label="Facebook"
+                value="Rodas Premier Lawn & Snow Services"
+                href={BUSINESS.facebook}
+                external
+              />
             </ul>
 
             <div className="mt-8 rounded-2xl bg-brand-gradient p-6 text-white">
@@ -61,11 +68,13 @@ function ContactRow({
   label,
   value,
   href,
+  external,
 }: {
   icon: typeof Phone;
   label: string;
   value: string;
   href?: string;
+  external?: boolean;
 }) {
   const inner = (
     <>
@@ -84,7 +93,11 @@ function ContactRow({
   return (
     <li>
       {href ? (
-        <a href={href} className="flex items-center gap-4 transition hover:opacity-80">
+        <a
+          href={href}
+          className="flex min-h-[44px] items-center gap-4 transition hover:opacity-80"
+          {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+        >
           {inner}
         </a>
       ) : (
