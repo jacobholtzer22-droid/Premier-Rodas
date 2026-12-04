@@ -9,8 +9,8 @@ const GROUPS: { label: string; items: [Item, Item] }[] = [
   {
     label: 'Lawn & Landscaping',
     items: [
-      { type: 'image', src: '/images/gallery/rodas-065.jpg', alt: 'Healthy, freshly striped lawn under a clear blue sky' },
-      { type: 'image', src: '/images/gallery/rodas-001.jpg', alt: 'Fresh black mulch ring with a natural stone border around a tree' },
+      { type: 'image', src: '/images/gallery/rodas-303.jpg', alt: 'Crew raking fresh river rock into a drainage bed under a deck' },
+      { type: 'image', src: '/images/gallery/rodas-306.jpg', alt: 'Finished boulder and river rock bed with perennials around a backyard deck' },
     ],
   },
   {

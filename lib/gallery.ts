@@ -3,6 +3,13 @@
 // Source: Clay's job photos, optimized to 1400px / ~360KB each.
 
 export const GALLERY_IMAGES: string[] = [
+  '/images/gallery/rodas-301.jpg',
+  '/images/gallery/rodas-302.jpg',
+  '/images/gallery/rodas-303.jpg',
+  '/images/gallery/rodas-304.jpg',
+  '/images/gallery/rodas-305.jpg',
+  '/images/gallery/rodas-306.jpg',
+  '/images/gallery/rodas-307.jpg',
   '/images/gallery/rodas-001.jpg',
   '/images/gallery/rodas-002.jpg',
   '/images/gallery/rodas-015.jpg',
