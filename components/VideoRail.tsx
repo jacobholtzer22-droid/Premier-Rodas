@@ -1,12 +1,12 @@
 import VideoTile from '@/components/VideoTile';
 
 const CLIPS = [
-  { n: '01', label: 'Tear-outs, rock beds and walls, clip 1' },
-  { n: '03', label: 'Tear-outs, rock beds and walls, clip 3' },
-  { n: '05', label: 'Tear-outs, rock beds and walls, clip 5' },
-  { n: '07', label: 'Tear-outs, rock beds and walls, clip 7' },
-  { n: '10', label: 'Tear-outs, rock beds and walls, clip 10' },
-  { n: '12', label: 'Tear-outs, rock beds and walls, clip 12' },
+  { n: '01', label: 'Landscaping clip 1' },
+  { n: '03', label: 'Landscaping clip 3' },
+  { n: '05', label: 'Landscaping clip 5' },
+  { n: '07', label: 'Landscaping clip 7' },
+  { n: '10', label: 'Landscaping clip 10' },
+  { n: '12', label: 'Landscaping clip 12' },
   { n: '21', label: 'Lawn care clip 1' },
   { n: '24', label: 'Lawn care clip 4' },
   { n: '30', label: 'Fall cleanup clip' },
