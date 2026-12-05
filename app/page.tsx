@@ -99,13 +99,13 @@ export default function HomePage() {
       {/* 1. HERO */}
       <section className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink text-white">
         <Image
-          src="/images/gallery/rodas-404.jpg"
-          alt="Finished mulch bed with boulders and steel edging beside a brick and siding home"
+          src="/images/gallery/rodas-301.jpg"
+          alt="Two Rodas Premier crew members setting boulders in a backyard lawn"
           fill
           priority
           quality={90}
           sizes="100vw"
-          className="-z-20 object-cover object-[50%_75%]"
+          className="-z-20 object-cover object-[50%_32%]"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/95 via-ink/45 to-ink/60" />
         <div className="container-page pb-10 pt-32 sm:pb-14">
