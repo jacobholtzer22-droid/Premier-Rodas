@@ -96,3 +96,4 @@ and retaining wall photos first (`FEATURED_FIRST` in `app/gallery/page.tsx`).
 ## 2026-12-05 (Clay's feedback)
 - rodas-431 and rodas-433 taken off the site and moved to .research/held: Clay said they are an old fall cleanup and the patio and retaining wall in them are not his work.
 - Gallery is now grouped by type of work in lib/galleryGroups.ts (landscaping 47, lawn 52, shrubs 15, fall cleanups 19, snow 9 = 142). A new photo must be added to lib/gallery.ts and to one group.
+- Videos texted by Clay 12-05 11:11 AM: sent 6, unique 6, placed 6, rejected 0. public/videos/job-01..06.mp4 (720x1280) + posters. All six lead the Landscaping video group on /gallery and the home "Watch the crew work" row; job-05 also in the gallery showcase.

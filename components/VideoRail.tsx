@@ -1,16 +1,16 @@
 import VideoTile from '@/components/VideoTile';
 
 const CLIPS = [
-  { n: '01', label: 'Landscaping clip 1' },
-  { n: '03', label: 'Landscaping clip 3' },
-  { n: '05', label: 'Landscaping clip 5' },
-  { n: '07', label: 'Landscaping clip 7' },
-  { n: '10', label: 'Landscaping clip 10' },
-  { n: '12', label: 'Landscaping clip 12' },
-  { n: '21', label: 'Lawn care clip 1' },
-  { n: '24', label: 'Lawn care clip 4' },
-  { n: '30', label: 'Fall cleanup clip' },
-  { n: '32', label: 'Snow removal clip' },
+  { f: 'job-05', label: 'Boulder and rock bed install along a deck' },
+  { f: 'job-02', label: 'Grading under a deck with a compact loader' },
+  { f: 'job-06', label: 'Finished river rock around a pool' },
+  { f: 'job-04', label: 'Hauling material along a pool deck' },
+  { f: 'job-03', label: 'Loading out brush at a commercial property' },
+  { f: 'job-01', label: 'Laying new sod' },
+  { f: 'fb-21', label: 'Lawn maintenance clip 1' },
+  { f: 'fb-24', label: 'Lawn maintenance clip 2' },
+  { f: 'fb-30', label: 'Fall cleanup clip' },
+  { f: 'fb-32', label: 'Snow removal clip' },
 ];
 
 /** Horizontally scrollable row of vertical clips. */
@@ -22,10 +22,10 @@ export default function VideoRail() {
       aria-label="Job videos"
     >
       {CLIPS.map((c) => (
-        <div key={c.n} role="listitem" className="w-[62vw] max-w-[280px] flex-none snap-start sm:w-[260px]">
+        <div key={c.f} role="listitem" className="w-[62vw] max-w-[280px] flex-none snap-start sm:w-[260px]">
           <VideoTile
-            src={`/videos/fb-${c.n}.mp4`}
-            poster={`/videos/fb-${c.n}.jpg`}
+            src={`/videos/${c.f}.mp4`}
+            poster={`/videos/${c.f}.jpg`}
             label={c.label}
             className="aspect-[9/16]"
           />

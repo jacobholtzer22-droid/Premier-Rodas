@@ -3,8 +3,15 @@ export type FbVideo = { src: string; poster: string; w: number; h: number };
 
 export const VIDEO_GROUPS: { label: string; videos: FbVideo[] }[] = [
   {
-    label: 'Tear-outs, rock and boulder beds, retaining walls',
+    label: 'Landscaping',
     videos: [
+      // Clay's own files, texted 2026-12-05 (full quality)
+      { src: '/videos/job-05.mp4', poster: '/videos/job-05.jpg', w: 720, h: 1280 },
+      { src: '/videos/job-02.mp4', poster: '/videos/job-02.jpg', w: 720, h: 1280 },
+      { src: '/videos/job-06.mp4', poster: '/videos/job-06.jpg', w: 720, h: 1280 },
+      { src: '/videos/job-04.mp4', poster: '/videos/job-04.jpg', w: 720, h: 1280 },
+      { src: '/videos/job-03.mp4', poster: '/videos/job-03.jpg', w: 720, h: 1280 },
+      { src: '/videos/job-01.mp4', poster: '/videos/job-01.jpg', w: 720, h: 1280 },
       { src: '/videos/fb-01.mp4', poster: '/videos/fb-01.jpg', w: 540, h: 960 },
       { src: '/videos/fb-02.mp4', poster: '/videos/fb-02.jpg', w: 540, h: 960 },
       { src: '/videos/fb-03.mp4', poster: '/videos/fb-03.jpg', w: 540, h: 960 },
@@ -28,7 +35,7 @@ export const VIDEO_GROUPS: { label: string; videos: FbVideo[] }[] = [
     ],
   },
   {
-    label: 'Lawn care',
+    label: 'Lawn maintenance',
     videos: [
       { src: '/videos/fb-21.mp4', poster: '/videos/fb-21.jpg', w: 540, h: 960 },
       { src: '/videos/fb-22.mp4', poster: '/videos/fb-22.jpg', w: 960, h: 540 },
@@ -49,7 +56,7 @@ export const VIDEO_GROUPS: { label: string; videos: FbVideo[] }[] = [
     ],
   },
   {
-    label: 'Snow removal',
+    label: 'Snow & ice management',
     videos: [
       { src: '/videos/fb-32.mp4', poster: '/videos/fb-32.jpg', w: 540, h: 960 },
       { src: '/videos/fb-33.mp4', poster: '/videos/fb-33.jpg', w: 538, h: 960 },

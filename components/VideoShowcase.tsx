@@ -10,7 +10,7 @@ const GROUPS: { label: string; items: [Item, Item] }[] = [
   {
     label: 'Lawn & Landscaping',
     items: [
-      { type: 'video', src: '/videos/fb-10.mp4', poster: '/videos/fb-10.jpg', label: 'Lawn and landscaping clip' },
+      { type: 'video', src: '/videos/job-05.mp4', poster: '/videos/job-05.jpg', label: 'Lawn and landscaping clip' },
       { type: 'image', src: '/images/gallery/rodas-306.jpg', alt: 'Finished boulder and river rock bed with perennials around a backyard deck' },
     ],
   },
