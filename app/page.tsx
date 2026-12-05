@@ -8,9 +8,9 @@ import Photo from '@/components/Photo';
 import { SERVICES, TESTIMONIALS, SERVICE_AREAS, BUSINESS } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Landscaping, Tear-Outs & Rock Beds in Grand Rapids, MI | Rodas Premier',
+  title: 'Landscaping, Lawn Maintenance & Snow Removal in Grand Rapids, MI | Rodas Premier',
   description:
-    'Landscape tear-outs, rock and boulder beds, retaining walls, lawn care and snow removal in Grand Rapids and West Michigan. Locally owned, licensed and insured.',
+    'Full-service landscaping, weekly lawn maintenance and snow and ice management for residential and commercial properties in Grand Rapids and West Michigan. Locally owned, licensed and insured.',
 };
 
 const HERO_REVIEW = {
@@ -19,11 +19,13 @@ const HERO_REVIEW = {
     'Rodas Premier Lawn and Snow Service is a reliable, consistent team that will more than meet your expectations.',
 };
 
+const HERO_BADGES = ['Locally Owned', 'Licensed & Insured', 'Residential & Commercial'];
+
 const TRUST = [
-  'Locally owned',
-  'Licensed & insured',
+  'Landscaping',
+  'Lawn maintenance',
+  'Snow & ice management',
   '100% recommended on Facebook (10 reviews)',
-  'Grand Rapids & West Michigan',
 ];
 
 type Project = { src: string; alt: string; caption: string; pos?: string };
@@ -41,26 +43,27 @@ const TALL: Project[] = [
     pos: 'object-[50%_90%]',
   },
   {
-    src: '/images/gallery/rodas-431.jpg',
-    alt: 'Timber retaining wall along a concrete patio beside a home',
-    caption: 'Timber retaining wall beside a patio',
+    src: '/images/gallery/rodas-416.jpg',
+    alt: 'Stand-on mower on a striped lawn in front of an office building',
+    caption: 'Weekly mowing at a commercial property',
   },
 ];
 const ROW2: Project[] = [
   {
-    src: '/images/gallery/rodas-490.jpg',
-    alt: 'Overgrown brush and shrubs on a slope before clearing',
-    caption: 'Overgrown slope, before the tear-out',
+    src: '/images/gallery/rodas-475.jpg',
+    alt: 'Fresh red mulch bed with shrubs and an ornamental tree at the end of a driveway',
+    caption: 'Fresh mulch and bed maintenance',
   },
   {
-    src: '/images/gallery/rodas-491.jpg',
-    alt: 'New planting bed with young shrubs and fresh mulch beside a deck walkway',
-    caption: 'Cleared and replanted with fresh mulch',
+    src: '/images/gallery/rodas-465.jpg',
+    alt: 'Crew member vacuuming a large pile of leaves into a truck at the curb',
+    caption: 'Fall leaf cleanup and haul-away',
   },
   {
-    src: '/images/gallery/rodas-435.jpg',
-    alt: 'Cleared yard edge behind a garage with cut brush and hostas left in place',
-    caption: 'Yard edge cleaned out and cut back',
+    src: '/images/gallery/rodas-277.jpg',
+    alt: 'Rodas Premier plow truck clearing a snow-covered street between townhomes at night',
+    caption: 'Snow plowing for a townhome community',
+    pos: 'object-[50%_72%]',
   },
 ];
 
@@ -109,20 +112,29 @@ export default function HomePage() {
           <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:items-end">
             <div>
               <h1 className="max-w-3xl font-display text-[2.75rem] font-bold leading-[1] tracking-[-0.035em] text-white sm:text-6xl lg:text-[4.75rem]">
-                Tear-outs, rock beds &amp; lawn care in Grand Rapids.
+                Your Property. Our Priority. Every Season.
               </h1>
-              <p className="mt-5 max-w-xl text-lg leading-[1.65] text-white/90">
-                Old beds torn out and rebuilt with river rock, boulders and retaining walls. Weekly
-                mowing and snow plowing too.
+              <p className="mt-5 max-w-2xl text-lg leading-[1.65] text-white/90">
+                From professional landscaping and weekly lawn maintenance to dependable snow and ice
+                management, we keep residential and commercial properties looking their best
+                year-round throughout Grand Rapids and surrounding areas.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link href="/contact" className="btn-primary !bg-white !text-ink hover:!bg-paper">
-                  Get a Free Quote
+                  Request a Free Estimate
                 </Link>
                 <a href={BUSINESS.phoneHref} className="btn-ghost-light">
                   <Phone className="mr-2 h-4 w-4" /> {BUSINESS.phone}
                 </a>
               </div>
+              <ul className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-[15px] font-semibold text-white">
+                {HERO_BADGES.map((b, i) => (
+                  <li key={b} className="flex items-center gap-x-3">
+                    {i > 0 && <span aria-hidden="true" className="text-gold-400">|</span>}
+                    {b}
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <figure className="rounded-md border border-white/25 bg-ink/45 p-6 backdrop-blur-md lg:justify-self-end lg:max-w-sm">

@@ -7,7 +7,7 @@ import VideoShowcase from '@/components/VideoShowcase';
 import VideoGallery from '@/components/VideoGallery';
 import { Facebook } from 'lucide-react';
 import { BUSINESS } from '@/lib/content';
-import { GALLERY_IMAGES } from '@/lib/gallery';
+import { GALLERY_GROUPS } from '@/lib/galleryGroups';
 
 export const metadata: Metadata = {
   title: 'Gallery: Our Work | Rodas Premier Landscaping',
@@ -15,27 +15,18 @@ export const metadata: Metadata = {
     'See examples of our lawn care, landscaping, and snow removal work across Grand Rapids and West Michigan.',
 };
 
-// Tear-out, bush removal, rock, boulder and retaining wall photos lead the grid.
-const FEATURED_FIRST = ['493', '492', '490', '491', '431', '435', '436', '433', '467'].map(
-  (n) => `/images/gallery/rodas-${n}.jpg`,
-);
-const ORDERED_IMAGES = [
-  ...FEATURED_FIRST.filter((f) => GALLERY_IMAGES.includes(f)),
-  ...GALLERY_IMAGES.filter((f) => !FEATURED_FIRST.includes(f)),
-];
-
 export default function GalleryPage() {
   return (
     <>
       <PageHero
-        image="/images/gallery/rodas-491.jpg"
+        image="/images/gallery/rodas-118.jpg"
         position="object-[50%_60%]"
         title="See the work."
-        description="Real lawns, beds and walls from jobs across West Michigan. New photos are added as we wrap each project."
+        description="Landscaping, lawn maintenance, cleanups and snow work from residential and commercial properties across West Michigan, sorted by type of job."
       />
 
       <Section className="bg-paper">
-        <GalleryGrid images={ORDERED_IMAGES} />
+        <GalleryGrid groups={GALLERY_GROUPS} />
       </Section>
 
       <Section id="videos">

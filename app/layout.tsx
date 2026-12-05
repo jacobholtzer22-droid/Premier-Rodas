@@ -37,14 +37,14 @@ const LOCAL_BUSINESS_JSON_LD = {
 };
 
 export const metadata: Metadata = {
-  title: 'Landscaping, Tear-Outs & Rock Beds in Grand Rapids, MI | Rodas Premier',
+  title: 'Landscaping, Lawn Maintenance & Snow Removal in Grand Rapids, MI | Rodas Premier',
   description:
-    'Landscape tear-outs, rock and boulder beds, retaining walls, lawn care and snow removal in Grand Rapids and West Michigan. Locally owned, licensed and insured.',
+    'Full-service landscaping, weekly lawn maintenance and snow and ice management for residential and commercial properties in Grand Rapids and West Michigan. Locally owned, licensed and insured.',
   metadataBase: new URL('https://www.rodaspremierlandscaping.com'),
   openGraph: {
     title: 'Rodas Premier Landscaping | Grand Rapids, MI',
     description:
-      'Tear-outs, rock and boulder beds, retaining walls, lawn care and snow removal across Grand Rapids and West Michigan.',
+      'Landscaping, lawn maintenance and snow and ice management for residential and commercial properties across Grand Rapids and West Michigan.',
     type: 'website',
   },
 };

@@ -92,3 +92,7 @@ and retaining wall photos first (`FEATURED_FIRST` in `app/gallery/page.tsx`).
 - All site copy/contact details live in `lib/content.ts`.
 
 - 2026-12-04: rodas-445.jpg (customer business sign visible) taken off the site; file kept at .research/held/rodas-445.jpg, not served.
+
+## 2026-12-05 (Clay's feedback)
+- rodas-431 and rodas-433 taken off the site and moved to .research/held: Clay said they are an old fall cleanup and the patio and retaining wall in them are not his work.
+- Gallery is now grouped by type of work in lib/galleryGroups.ts (landscaping 47, lawn 52, shrubs 15, fall cleanups 19, snow 9 = 142). A new photo must be added to lib/gallery.ts and to one group.

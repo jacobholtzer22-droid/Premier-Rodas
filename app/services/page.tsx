@@ -7,16 +7,16 @@ import Photo from '@/components/Photo';
 import { SERVICES } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Services: Tear-Outs, Rock Beds, Lawn Care & Snow Removal | Rodas Premier Landscaping',
+  title: 'Services: Landscaping, Lawn Maintenance & Snow Removal | Rodas Premier Landscaping',
   description:
-    'Landscape tear-outs, rock and boulder beds, retaining walls, lawn care and snow removal across Grand Rapids and West Michigan.',
+    'Landscaping, weekly lawn maintenance, and snow and ice management for residential and commercial properties across Grand Rapids and West Michigan.',
 };
 
 const TEAROUT_PHOTOS = [
   { src: '/images/gallery/rodas-490.jpg', alt: 'Overgrown brush and shrubs on a slope before clearing' },
   { src: '/images/gallery/rodas-435.jpg', alt: 'Cleared yard edge behind a garage with cut brush and hostas left in place' },
   { src: '/images/gallery/rodas-491.jpg', alt: 'New planting bed with young shrubs and fresh mulch beside a deck walkway' },
-  { src: '/images/gallery/rodas-431.jpg', alt: 'Timber retaining wall along a concrete patio beside a home' },
+  { src: '/images/gallery/rodas-493.jpg', alt: 'Finished boulder and river rock bed with perennials along a backyard deck' },
 ];
 
 export default function ServicesPage() {
@@ -26,7 +26,7 @@ export default function ServicesPage() {
         image="/images/gallery/rodas-118.jpg"
         position="object-[50%_60%]"
         title="Landscaping, lawn care and snow."
-        description="One local crew for the work that keeps your property looking its best, from the first tear-out to the last plow."
+        description="One local crew keeping residential and commercial properties looking their best, every season."
       />
 
       {SERVICES.map((s, i) => {
@@ -64,7 +64,7 @@ export default function ServicesPage() {
 
       <section className="bg-ink py-16 text-white sm:py-24">
         <div className="container-page">
-          <h2 className="h-section max-w-2xl !text-white">Tear-outs, rock beds and retaining walls.</h2>
+          <h2 className="h-section max-w-2xl !text-white">Tear-outs and rebuilt beds.</h2>
           <p className="mt-4 max-w-xl text-lg leading-[1.7] text-white/85">
             Overgrown beds cleared, old shrubs pulled out, and the space rebuilt to last.
           </p>
